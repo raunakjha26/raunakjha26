@@ -56,11 +56,7 @@ I love turning ideas into playful, responsive interfaces and experimenting with 
 
 <!-- Animated Contribution Snake (powered by .github/workflows/snake.yml) -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raunakjha26/raunakjha26/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raunakjha26/raunakjha26/output/github-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/raunakjha26/raunakjha26/output/github-snake.svg" />
-  </picture>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/raunakjha26/raunakjha26/output/github-snake-dark.svg" />
 </p>
 
 ---
