@@ -7,7 +7,7 @@
 <h1 align="center"><code>print("Hello, World! I'm Raunak")</code></h1>
 
 <p align="center">
-  <img src="./assets/hero.gif" width="620" alt="Raunak's cozy animated pixel-art coding desk" />
+  <img src="./assets/hero.gif" width="100%" alt="Raunak's cozy animated pixel-art coding desk" />
 </p>
 
 ---
